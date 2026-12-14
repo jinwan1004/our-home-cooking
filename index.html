@@ -4,29 +4,98 @@
 <meta name="theme-color" content="#f5ede2"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="우리 집 쿠킹">
 <title>우리 집 쿠킹</title>
 <style>
-:root{--bg:#f6efe5;--paper:#fffdf9;--ink:#3b2c22;--sub:#887668;--line:#eadfd2;--accent:#a65f3b;--soft:#f4e7da;--green:#71845b;--red:#b85d50;--shadow:0 7px 22px #6f4b3012}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif}button,input,textarea,select{font:inherit}button{border:0;cursor:pointer}main{max-width:760px;margin:auto;padding:18px 16px 100px}.head{display:flex;justify-content:space-between;align-items:center;margin:4px 0 18px}.brand{font-size:12px;letter-spacing:1.5px;color:var(--sub);font-weight:800}.head h1{font-size:24px;margin:3px 0 0}.iconbtn{background:var(--paper);border:1px solid var(--line);border-radius:50%;width:42px;height:42px;font-size:19px}.hero{background:linear-gradient(125deg,#f1dfca,#fff8ee 58%,#f7eadb);border:1px solid #ead8c5;border-radius:22px;padding:19px;margin-bottom:18px}.hero small{color:#98603f;font-weight:800;letter-spacing:.4px}.hero h2{font-size:22px;margin:8px 0}.muted{color:var(--sub);font-size:13px}.section{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 10px}.section h2{font-size:18px;margin:0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.card{background:var(--paper);border:1px solid var(--line);border-radius:19px;overflow:hidden;box-shadow:var(--shadow)}.foodimg{height:118px;background:#f1e7dc;display:flex;align-items:center;justify-content:center;font-size:54px;overflow:hidden}.foodimg img{width:100%;height:100%;object-fit:cover}.body{padding:12px}.body h3{font-size:15px;margin:0 0 5px}.tag{display:inline-block;background:#f4e9de;color:#80583f;border-radius:20px;padding:4px 8px;font-size:11px;margin:2px 3px 2px 0}.tabs{position:fixed;bottom:0;left:0;right:0;background:#fffaf3ed;backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:5;padding:7px max(5px,env(safe-area-inset-right)) calc(7px + env(safe-area-inset-bottom));}.tabs button{flex:1;max-width:110px;background:transparent;color:#988779;font-size:10px;padding:5px 2px}.tabs button b{display:block;font-size:20px;margin-bottom:2px}.tabs button.active{color:var(--accent);font-weight:800}.panel{background:transparent}.panel h2{font-size:21px;margin:8px 0 15px}.box{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px;margin:10px 0}.row{display:flex;align-items:center;gap:8px}.between{justify-content:space-between}.grow{flex:1;min-width:0}.field{width:100%;padding:12px;border:1px solid var(--line);border-radius:11px;background:var(--paper);margin:5px 0;color:var(--ink)}.btn{background:var(--accent);color:#fffaf5;border-radius:12px;padding:11px 14px;font-weight:700}.btn.light{background:var(--soft);color:var(--accent)}.btn.red{background:#faeeee;color:var(--red)}.form{display:flex;gap:7px;align-items:center}.form .field{min-width:0}.small{font-size:12px;color:var(--sub)}.recipe{margin:10px 0}.recipe .foodimg{height:155px}.detailsteps li{padding:9px 0;border-bottom:1px solid var(--line);line-height:1.55}.timer{background:#f5eadf;border-radius:14px;padding:12px;margin-top:10px}.timer strong{font-size:24px;font-variant-numeric:tabular-nums}.empty{text-align:center;padding:30px 12px;color:var(--sub)}.hidden{display:none!important}.photo{width:76px;height:76px;border-radius:12px;object-fit:cover;background:#f1e7dc}.notice{padding:11px 13px;background:#fff8e8;border:1px solid #f0e5c9;border-radius:12px;color:#79633b;font-size:12px;line-height:1.5;margin:12px 0}
+:root{
+ --bg:#f8f0e6;--paper:#fffaf3;--paper2:#f4e7d8;--ink:#38271d;--sub:#8a7565;
+ --line:#ead9c7;--accent:#a95f35;--accent2:#d28a58;--olive:#78815a;
+ --shadow:0 8px 24px rgba(83,52,29,.09);--radius:22px
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif}
+button,input,textarea,select{font:inherit}button{border:0;cursor:pointer}
+main{max-width:760px;margin:auto;padding:18px 17px 104px}
+.head{display:flex;justify-content:space-between;align-items:center;margin:5px 2px 17px}
+.brandline{display:flex;align-items:center;gap:9px;color:#8c684d;font-size:12px;font-weight:800;letter-spacing:1.2px}
+.chefmark{width:35px;height:35px;border-radius:13px;background:#f0dfcb;display:grid;place-items:center;font-size:20px}
+.head h1{font-size:24px;letter-spacing:-.7px;margin:4px 0 1px}
+.muted{color:var(--sub);font-size:13px}
+.iconbtn{background:var(--paper);border:1px solid var(--line);border-radius:50%;width:43px;height:43px;font-size:19px;color:var(--ink);box-shadow:0 3px 10px #57391b0b}
+.searchbar{display:flex;align-items:center;gap:9px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:0 14px;margin:16px 0 15px;box-shadow:0 4px 14px #57391b08}
+.searchbar span{font-size:18px;color:#9b806c}.searchbar input{border:0!important;background:transparent!important;margin:0!important;padding:14px 0!important;outline:none}
+.hero{position:relative;min-height:210px;border-radius:25px;overflow:hidden;margin:0 0 17px;background:#78513a;box-shadow:var(--shadow);isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(47,29,18,.76),rgba(47,29,18,.34) 53%,rgba(47,29,18,.04)),var(--hero-image);background-size:cover;background-position:center;z-index:-1}
+.hero-content{padding:23px 21px;color:#fffaf4;max-width:78%}
+.hero small{font-size:12px;color:#f5d4b5;font-weight:800;letter-spacing:.5px}
+.hero h2{font-size:24px;line-height:1.3;margin:9px 0 8px;letter-spacing:-.5px}
+.hero .muted{color:#f4e4d6;font-size:12px}
+.btn{background:var(--accent);color:#fffaf5;border-radius:13px;padding:11px 15px;font-weight:750;box-shadow:0 4px 10px #80431f22}
+.btn.light{background:#f2e3d4;color:#92532f;box-shadow:none}
+.btn.red{background:#faeeee;color:#b85d50;box-shadow:none}
+.hero .btn{background:#fff5e9;color:#7e492d;margin-top:12px;padding:10px 15px}
+.section{display:flex;align-items:center;justify-content:space-between;margin:21px 2px 11px}
+.section h2{font-size:18px;margin:0;letter-spacing:-.3px}
+.textlink{background:transparent;color:var(--accent);font-weight:750;padding:7px 3px}
+.quickgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:12px 0 19px}
+.quick{background:linear-gradient(145deg,#fffaf3,#f5e9dc);border:1px solid #edddcd;border-radius:17px;padding:13px 5px 11px;text-align:center;color:#654832;box-shadow:0 4px 12px #57391b08}
+.quick .qicon{display:block;font-size:22px;margin-bottom:5px}.quick b{font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:19px;overflow:hidden;box-shadow:var(--shadow)}
+.foodimg{height:145px;background:#eadbca;display:flex;align-items:center;justify-content:center;font-size:44px;overflow:hidden;position:relative}
+.foodimg img{width:100%;height:100%;object-fit:cover;display:block}
+.body{padding:12px 13px 14px}.body h3{font-size:15px;margin:0 0 6px;letter-spacing:-.2px}
+.body p{line-height:1.5;margin:8px 0;color:#887566}
+.tag{display:inline-block;background:#f2e6d9;color:#80583f;border-radius:20px;padding:4px 8px;font-size:11px;margin:2px 3px 2px 0}
+.card .iconbtn{width:34px;height:34px;font-size:17px;box-shadow:none}
+.tabs{position:fixed;bottom:0;left:0;right:0;background:rgba(255,250,243,.94);backdrop-filter:blur(15px);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:5;padding:7px max(5px,env(safe-area-inset-right)) calc(7px + env(safe-area-inset-bottom));box-shadow:0 -5px 18px #6844260a}
+.tabs button{flex:1;max-width:110px;background:transparent;color:#9b8878;font-size:10px;padding:5px 2px}
+.tabs button b{display:block;font-size:21px;margin-bottom:3px;font-weight:500}
+.tabs button.active{color:var(--accent);font-weight:850}
+.panel{background:transparent}.panel h2{font-size:21px;margin:8px 0 15px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:14px;margin:10px 0;box-shadow:0 4px 13px #57391b08}
+.row{display:flex;align-items:center;gap:8px}.between{justify-content:space-between}.grow{flex:1;min-width:0}
+.field{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:5px 0;color:var(--ink)}
+.form{display:flex;gap:7px;align-items:center}.form .field{min-width:0}
+.small{font-size:12px;color:var(--sub)}
+.recipe{margin:10px 0}.recipe .foodimg{height:220px}
+.detailsteps li{padding:10px 0;border-bottom:1px solid var(--line);line-height:1.55}
+.timer{background:#f5eadf;border-radius:14px;padding:12px;margin-top:10px}.timer strong{font-size:24px;font-variant-numeric:tabular-nums}
+.empty{text-align:center;padding:30px 12px;color:var(--sub)}
+.hidden{display:none!important}
+.photo{width:76px;height:76px;border-radius:12px;object-fit:cover;background:#f1e7dc}
+.notice{padding:11px 13px;background:#fff8e8;border:1px solid #f0e5c9;border-radius:12px;color:#79633b;font-size:12px;line-height:1.5;margin:12px 0}
+.horizontal-recipes{display:grid;grid-auto-flow:column;grid-auto-columns: minmax(210px,68%);overflow-x:auto;gap:12px;padding:2px 1px 12px;scroll-snap-type:x mandatory}
+.horizontal-recipes .card{scroll-snap-align:start}
+.horizontal-recipes .foodimg{height:132px}
+.home-status{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.home-status .box{margin:0;text-align:center;padding:14px 8px}
+.home-status strong{display:block;font-size:20px;color:var(--accent)}
+@media(min-width:620px){.hero{min-height:245px}.hero-content{padding:30px}.hero h2{font-size:29px}.foodimg{height:175px}.horizontal-recipes{grid-auto-columns:240px}}
 </style></head><body><main>
-<header class="head"><div><div class="brand">우리 집 쿠킹</div><h1>우리 집 쿠킹</h1><div class="muted">오늘도 맛있는 한 끼를 함께</div></div><button class="iconbtn" onclick="go('설정')" aria-label="설정">⚙</button></header>
+<header class="head"><div><div class="brandline"><span class="chefmark">♨</span><span>우리 집 쿠킹</span></div><h1>오늘도 맛있는 한 끼를 함께</h1><div class="muted">우리 둘의 취향을 담은 집밥 이야기</div></div><button class="iconbtn" onclick="go('설정')" aria-label="설정">⚙</button></header>
 <div id="app"></div></main>
 <nav class="tabs"><button data-tab="홈" class="active"><b>⌂</b>홈</button><button data-tab="레시피"><b>▤</b>레시피</button><button data-tab="냉장고"><b>▣</b>냉장고</button><button data-tab="장보기"><b>🛒</b>장보기</button><button data-tab="요리기록"><b>♡</b>요리 기록</button></nav>
 <script>
 const $=s=>document.querySelector(s), load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}, save=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
-let page='홈', fav=load('fav',[]), fridge=load('fridge',[]), shopping=load('shopping',[]), diary=load('diary',[]), photos=load('diaryPhotos',{}), timerId=null, remaining=0;
+let page='홈', fav=load('fav',[]), fridge=load('fridge',[]), shopping=load('shopping',[]), diary=load('diary',[]), photos=load('diaryPhotos',{}), customRecipes=load('customRecipes',[]), timerId=null, remaining=0;
 const recipes=[
-{id:'r1',name:'매콤 로제찜닭',kind:'퓨전',time:45,level:'보통',emoji:'🍲',desc:'고소한 로제 소스에 매콤함을 더한 찜닭',ing:'닭다리살 600g, 우유 300ml, 체다치즈 2장, 고추장 1큰술, 넓적당면 100g',steps:['넓적당면을 미지근한 물에 불려 주세요.','닭다리살을 한입 크기로 자르고 소금·후추로 밑간합니다.','팬에 버터를 녹이고 닭고기 겉면을 노릇하게 익힙니다.','우유와 고추장, 다진 마늘을 넣고 중약불로 끓입니다.','불린 당면을 넣고 익힌 뒤 체다치즈를 녹여 마무리합니다.']},
-{id:'r2',name:'차돌 숙주볶음',kind:'중식',time:20,level:'쉬움',emoji:'🥘',desc:'센 불에 빠르게 볶아 불향을 살린 요리',ing:'차돌박이 250g, 숙주 250g, 마늘 4쪽, 굴소스 1큰술',steps:['마늘을 편으로 썰어 준비합니다.','팬을 충분히 달군 뒤 차돌박이를 볶습니다.','마늘과 숙주를 넣고 센 불에서 빠르게 볶습니다.','굴소스로 간을 맞추고 바로 담아냅니다.']},
-{id:'r3',name:'토마토 달걀볶음',kind:'중식',time:15,level:'쉬움',emoji:'🍅',desc:'부드러운 달걀과 토마토의 산뜻한 조합',ing:'토마토 2개, 달걀 4개, 대파 약간, 소금·설탕 약간',steps:['토마토를 먹기 좋은 크기로 자릅니다.','달걀에 소금을 넣어 풀고 반숙으로 볶아 덜어 둡니다.','토마토를 볶아 즙이 나오면 간을 맞춥니다.','달걀을 다시 넣고 가볍게 섞어 마무리합니다.']},
-{id:'r4',name:'얼큰 소고기 전골',kind:'한식',time:50,level:'보통',emoji:'🍲',desc:'버섯과 채소를 넉넉히 넣은 얼큰한 전골',ing:'소고기 250g, 버섯 150g, 배추 200g, 고춧가루 1큰술, 국간장 1큰술',steps:['채소와 버섯을 먹기 좋게 손질합니다.','냄비에 소고기와 양념을 넣어 볶습니다.','물 또는 육수를 붓고 끓입니다.','채소와 버섯을 넣고 충분히 익혀 냅니다.']},
-{id:'r5',name:'명란 크림 우동',kind:'일식',time:25,level:'쉬움',emoji:'🍜',desc:'명란의 감칠맛을 살린 고소한 우동',ing:'우동면 2개, 명란 1줄, 우유 250ml, 버터 15g, 김가루',steps:['명란은 껍질을 제거해 알만 준비합니다.','팬에 버터를 녹이고 우유를 넣어 데웁니다.','우동면을 넣고 풀어가며 끓입니다.','불을 약하게 줄이고 명란을 섞어 김가루를 올립니다.']},
-{id:'r6',name:'닭다리살 샐러드 파스타',kind:'양식',time:35,level:'보통',emoji:'🥗',desc:'구운 닭다리살과 신선한 채소를 곁들인 파스타',ing:'파스타면 160g, 닭다리살 250g, 샐러드 채소 2줌, 올리브유, 레몬즙',steps:['파스타면을 삶아 찬물에 헹구고 물기를 뺍니다.','닭다리살에 소금·후추를 뿌려 노릇하게 굽습니다.','올리브유와 레몬즙, 간장으로 소스를 만듭니다.','면과 채소, 닭고기를 소스에 버무립니다.']}
+{id:'r1',name:'매콤 로제찜닭',kind:'퓨전',time:45,level:'보통',emoji:'🍲',photo:'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=900&auto=format&fit=crop&q=85',desc:'고소한 로제 소스에 매콤함을 더한 찜닭',ing:'닭다리살 600g, 우유 300ml, 체다치즈 2장, 고추장 1큰술, 넓적당면 100g',steps:['넓적당면을 미지근한 물에 불려 주세요.','닭다리살을 한입 크기로 자르고 소금·후추로 밑간합니다.','팬에 버터를 녹이고 닭고기 겉면을 노릇하게 익힙니다.','우유와 고추장, 다진 마늘을 넣고 중약불로 끓입니다.','불린 당면을 넣고 익힌 뒤 체다치즈를 녹여 마무리합니다.']},
+{id:'r2',name:'차돌 숙주볶음',kind:'중식',time:20,level:'쉬움',emoji:'🥘',photo:'https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900&auto=format&fit=crop&q=85',desc:'센 불에 빠르게 볶아 불향을 살린 요리',ing:'차돌박이 250g, 숙주 250g, 마늘 4쪽, 굴소스 1큰술',steps:['마늘을 편으로 썰어 준비합니다.','팬을 충분히 달군 뒤 차돌박이를 볶습니다.','마늘과 숙주를 넣고 센 불에서 빠르게 볶습니다.','굴소스로 간을 맞추고 바로 담아냅니다.']},
+{id:'r3',name:'토마토 달걀볶음',kind:'중식',time:15,level:'쉬움',emoji:'🍅',photo:'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=900&auto=format&fit=crop&q=85',desc:'부드러운 달걀과 토마토의 산뜻한 조합',ing:'토마토 2개, 달걀 4개, 대파 약간, 소금·설탕 약간',steps:['토마토를 먹기 좋은 크기로 자릅니다.','달걀에 소금을 넣어 풀고 반숙으로 볶아 덜어 둡니다.','토마토를 볶아 즙이 나오면 간을 맞춥니다.','달걀을 다시 넣고 가볍게 섞어 마무리합니다.']},
+{id:'r4',name:'얼큰 소고기 전골',kind:'한식',time:50,level:'보통',emoji:'🍲',photo:'https://images.unsplash.com/photo-1547592180-85f173990554?w=900&auto=format&fit=crop&q=85',desc:'버섯과 채소를 넉넉히 넣은 얼큰한 전골',ing:'소고기 250g, 버섯 150g, 배추 200g, 고춧가루 1큰술, 국간장 1큰술',steps:['채소와 버섯을 먹기 좋게 손질합니다.','냄비에 소고기와 양념을 넣어 볶습니다.','물 또는 육수를 붓고 끓입니다.','채소와 버섯을 넣고 충분히 익혀 냅니다.']},
+{id:'r5',name:'명란 크림 우동',kind:'일식',time:25,level:'쉬움',emoji:'🍜',photo:'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=900&auto=format&fit=crop&q=85',desc:'명란의 감칠맛을 살린 고소한 우동',ing:'우동면 2개, 명란 1줄, 우유 250ml, 버터 15g, 김가루',steps:['명란은 껍질을 제거해 알만 준비합니다.','팬에 버터를 녹이고 우유를 넣어 데웁니다.','우동면을 넣고 풀어가며 끓입니다.','불을 약하게 줄이고 명란을 섞어 김가루를 올립니다.']},
+{id:'r6',name:'닭다리살 샐러드 파스타',kind:'양식',time:35,level:'보통',emoji:'🥗',photo:'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=900&auto=format&fit=crop&q=85',desc:'구운 닭다리살과 신선한 채소를 곁들인 파스타',ing:'파스타면 160g, 닭다리살 250g, 샐러드 채소 2줌, 올리브유, 레몬즙',steps:['파스타면을 삶아 찬물에 헹구고 물기를 뺍니다.','닭다리살에 소금·후추를 뿌려 노릇하게 굽습니다.','올리브유와 레몬즙, 간장으로 소스를 만듭니다.','면과 채소, 닭고기를 소스에 버무립니다.']}
 ];
+recipes.push(...customRecipes);
 function go(p){page=p;document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.tab===p));render()}
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>go(b.dataset.tab));
-function card(r){return `<article class="card"><div class="foodimg">${r.photo?`<img src="${r.photo}">`:r.emoji}</div><div class="body"><div class="row between"><h3>${r.name}</h3><button class="iconbtn" style="width:34px;height:34px;font-size:17px" onclick="toggleFav('${r.id}')">${fav.includes(r.id)?'♥':'♡'}</button></div><div class="small">${r.time}분 · ${r.level} · ${r.kind}</div><p class="small">${r.desc}</p><button class="btn light" onclick="detail('${r.id}')">레시피 보기</button></div></article>`}
+function card(r){return `<article class="card"><div class="foodimg">${r.photo?`<img loading="lazy" src="${r.photo}" alt="${r.name}">`:r.emoji}</div><div class="body"><div class="row between"><h3>${r.name}</h3><button class="iconbtn" onclick="toggleFav('${r.id}')" aria-label="즐겨찾기">${fav.includes(r.id)?'♥':'♡'}</button></div><div class="small">${r.time}분 · ${r.level} · ${r.kind}</div><p class="small">${r.desc}</p><button class="btn light" onclick="detail('${r.id}')">레시피 보기　›</button></div></article>`}
 function render(){let a=$('#app');
-if(page==='홈'){a.innerHTML=`<section class="hero"><small>오늘의 메뉴 추천</small><h2>오늘은 매콤 로제찜닭 어떠세요?</h2><div class="muted">45분 · 보통 난이도 · 2인분</div><p><button class="btn" onclick="detail('r1')">레시피 확인하기</button></p></section><div class="section"><h2>추천 레시피</h2><button class="btn light" onclick="go('레시피')">전체 보기</button></div><div class="grid">${recipes.slice(0,4).map(card).join('')}</div><div class="section"><h2>우리 집 현황</h2></div><div class="box row between"><span>냉장고 재료 <b>${fridge.length}개</b></span><span>장보기 <b>${shopping.filter(x=>!x.done).length}개</b></span></div>`}
-if(page==='레시피'){a.innerHTML=`<h2>레시피</h2><input id="search" class="field" placeholder="메뉴명 또는 재료 검색"><div class="row"><button class="btn light" onclick="filterRecipes('전체')">전체</button>${['한식','양식','중식','일식','퓨전'].map(x=>`<button class="btn light" onclick="filterRecipes('${x}')">${x}</button>`).join('')}</div><div id="recipeList" class="grid" style="margin-top:12px">${recipes.map(card).join('')}</div><div class="box"><b>나만의 레시피 등록</b><input id="newName" class="field" placeholder="요리 이름"><textarea id="newDesc" class="field" placeholder="재료와 간단한 설명"></textarea><button class="btn" onclick="addRecipe()">레시피 추가</button></div>`;$('#search').oninput=e=>{$('#recipeList').innerHTML=recipes.filter(r=>(r.name+r.ing+r.desc).includes(e.target.value)).map(card).join('')}}
+if(page==='홈'){a.innerHTML=`<div class="searchbar"><span>⌕</span><input id="homeSearch" class="field" placeholder="레시피나 재료를 검색해 보세요" onkeydown="if(event.key==='Enter'){go('레시피');setTimeout(()=>{let q=$('#search');if(q){q.value=this.value;q.dispatchEvent(new Event('input'))}},30)}"></div>
+<section class="hero" style="--hero-image:url('https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&auto=format&fit=crop&q=90')"><div class="hero-content"><small>오늘의 추천 메뉴</small><h2>부드럽고 매콤한<br>매콤 로제찜닭</h2><div class="muted">45분 · 보통 난이도 · 2인분</div><button class="btn" onclick="detail('r1')">레시피 보기　›</button></div></section>
+<div class="quickgrid"><button class="quick" onclick="go('레시피')"><span class="qicon">💡</span><b>추천 메뉴</b></button><button class="quick" onclick="go('냉장고')"><span class="qicon">🧊</span><b>냉장고</b></button><button class="quick" onclick="go('장보기')"><span class="qicon">🛒</span><b>장보기</b></button><button class="quick" onclick="go('레시피')"><span class="qicon">📖</span><b>레시피</b></button><button class="quick" onclick="go('요리기록')"><span class="qicon">📝</span><b>요리 기록</b></button><button class="quick" onclick="go('즐겨찾기')"><span class="qicon">♡</span><b>즐겨찾기</b></button></div>
+<div class="section"><h2>오늘의 추천 메뉴</h2><button class="textlink" onclick="go('레시피')">더보기 ›</button></div><div class="horizontal-recipes">${recipes.slice(0,4).map(card).join('')}</div>
+<div class="section"><h2>우리 집 한눈에 보기</h2></div><div class="home-status"><div class="box"><span class="small">냉장고 재료</span><strong>${fridge.length}개</strong></div><div class="box"><span class="small">장보기 남은 항목</span><strong>${shopping.filter(x=>!x.done).length}개</strong></div></div>`}
+if(page==='레시피'){a.innerHTML=`<h2>레시피</h2><input id="search" class="field" placeholder="메뉴명 또는 재료 검색"><div class="row" style="flex-wrap:wrap"><button class="btn light" onclick="filterRecipes('전체')">전체</button><button class="btn light" onclick="go('즐겨찾기')">♡ 즐겨찾기</button>${['한식','양식','중식','일식','퓨전'].map(x=>`<button class="btn light" onclick="filterRecipes('${x}')">${x}</button>`).join('')}</div><div id="recipeList" class="grid" style="margin-top:12px">${recipes.map(card).join('')}</div><div class="box"><b>나만의 레시피 등록</b><input id="newName" class="field" placeholder="요리 이름"><textarea id="newDesc" class="field" placeholder="재료와 간단한 설명"></textarea><button class="btn" onclick="addRecipe()">레시피 추가</button></div>`;$('#search').oninput=e=>{$('#recipeList').innerHTML=recipes.filter(r=>(r.name+r.ing+r.desc).includes(e.target.value)).map(card).join('')}}
+if(page==='즐겨찾기'){let saved=recipes.filter(r=>fav.includes(r.id));a.innerHTML=`<h2>즐겨찾기</h2>${saved.length?`<div class="grid">${saved.map(card).join('')}</div>`:'<div class="empty">아직 즐겨찾기한 레시피가 없습니다.<br>마음에 드는 레시피의 ♡를 눌러 담아보세요.</div>'}`}
 if(page==='냉장고'){a.innerHTML=`<h2>냉장고 관리</h2><div class="box"><div class="form"><input id="fName" class="field" placeholder="재료명"><input id="fQty" class="field" placeholder="수량" style="max-width:85px"></div><label class="small">유통기한</label><input id="fDate" type="date" class="field"><button class="btn" onclick="addFridge()">재료 등록</button></div>${fridge.length?fridge.map((x,i)=>`<div class="box row"><div class="grow"><b>${x.name}</b> <span class="tag">${x.qty||'수량 미입력'}</span><div class="small">유통기한: ${x.date||'미등록'} ${x.date?expiry(x.date):''}</div></div><button class="btn red" onclick="delFridge(${i})">삭제</button></div>`).join(''):'<div class="empty">등록된 재료가 없습니다.</div>'}`}
 if(page==='장보기'){a.innerHTML=`<h2>장보기 목록</h2><div class="form"><input id="sName" class="field" placeholder="구매할 재료"><button class="btn" onclick="addShop()">추가</button></div>${shopping.map((x,i)=>`<div class="box row"><input type="checkbox" ${x.done?'checked':''} onchange="checkShop(${i},this.checked)"><span class="grow" style="${x.done?'text-decoration:line-through;color:#999':''}">${x.name}</span><button class="btn red" onclick="delShop(${i})">삭제</button></div>`).join('')}`}
 if(page==='요리기록'){a.innerHTML=`<h2>요리 기록</h2><div class="box"><input id="dName" class="field" placeholder="오늘 만든 요리"><textarea id="dMemo" class="field" placeholder="맛 평가와 다음에 바꾸고 싶은 점"></textarea><label class="small">요리 사진</label><input id="dPhoto" type="file" accept="image/*" class="field"><select id="dRate" class="field"><option>★★★★★</option><option>★★★★☆</option><option>★★★☆☆</option><option>★★☆☆☆</option><option>★☆☆☆☆</option></select><button class="btn" onclick="addDiary()">기록 저장</button></div>${diary.map((x,i)=>`<div class="box">${photos[i]?`<img src="${photos[i]}" style="width:100%;max-height:220px;object-fit:cover;border-radius:12px">`:''}<b>${x.name}</b><div class="small">${x.date} · ${x.rate}</div><p>${x.memo||''}</p></div>`).join('')}`}
@@ -47,6 +116,6 @@ function checkShop(i,v){shopping[i].done=v;save('shopping',shopping);render()}
 function delShop(i){shopping.splice(i,1);save('shopping',shopping);render()}
 function addDiary(){let n=$('#dName').value.trim();if(!n)return;let f=$('#dPhoto').files[0],entry={name:n,memo:$('#dMemo').value,rate:$('#dRate').value,date:new Date().toLocaleDateString('ko-KR')};diary.unshift(entry);if(f){let rd=new FileReader();rd.onload=()=>{photos[0]=rd.result;save('diaryPhotos',photos);save('diary',diary);render()};rd.readAsDataURL(f)}else{save('diary',diary);render()}}
 function filterRecipes(kind){let list=kind==='전체'?recipes:recipes.filter(r=>r.kind===kind);$('#recipeList').innerHTML=list.map(card).join('')}
-function addRecipe(){let n=$('#newName').value.trim();if(!n)return;recipes.push({id:'custom'+Date.now(),name:n,kind:'직접 등록',time:30,level:'보통',emoji:'🍽️',desc:$('#newDesc').value,ing:$('#newDesc').value,steps:['등록한 조리법을 확인하며 요리해 주세요.']});render()}
+function addRecipe(){let n=$('#newName').value.trim();if(!n)return;let r={id:'custom'+Date.now(),name:n,kind:'직접 등록',time:30,level:'보통',emoji:'🍽️',desc:$('#newDesc').value,ing:$('#newDesc').value,steps:['등록한 조리법을 확인하며 요리해 주세요.']};recipes.push(r);customRecipes.push(r);save('customRecipes',customRecipes);render()}
 render();
 </script></body></html>
